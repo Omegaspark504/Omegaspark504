@@ -1,163 +1,264 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=200&amp;section=header&amp;text=Aditya%20Lathi&amp;fontSize=50&amp;fontColor=fff&amp;animation=twinkling&amp;fontAlignY=38&amp;desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Builder&amp;descAlignY=58&amp;descSize=16" width="100%" />
+<!-- GH-ASCII PROFILE CARD -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="Omegaspark504's GitHub profile" src="dark_mode.svg" width="100%" />
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B+I'm+Aditya+Lathi;Full+Stack+Developer+%7C+AI%2FML+Builder;React+%7C+Node.js+%7C+Python+%7C+AWS;Open+to+Internships+%F0%9F%9A%80)](https://git.io/typing-svg)
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Omegaspark504&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/Omegaspark504?label=Followers&amp;style=flat&amp;color=0e75b6" alt="followers" />
-</p>
+<!-- ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Aditya%20Lathi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Developer&descAlignY=60&descSize=17" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Aditya+Lathi+%F0%9F%91%8B;Building+AI-powered+applications;Full+Stack+%7C+Backend+%7C+Machine+Learning;Turning+ideas+into+working+products."/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Omegaspark504&style=flat-square&color=58A6FF&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/Omegaspark504?style=flat-square&color=58A6FF&label=FOLLOWERS"/>
+
+<br/><br/>
+
+<a href="https://ppw-hazel.vercel.app">Portfolio</a> •
+<a href="https://linkedin.com/in/aditya-lathi">LinkedIn</a> •
+<a href="mailto:lathiaditya2018@gmail.com">Email</a> •
+<a href="https://leetcode.com/Omegaspark504">LeetCode</a>
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+## 👨‍💻 About Me
+
+I'm Aditya, a Computer Science student at **VIT Chennai**, interested in building software that combines intelligent systems with practical engineering.
+
+I enjoy working across the stack, experimenting with machine learning models, designing backend architectures and turning complex ideas into functional applications.
 
 ```yaml
 name       : Aditya Lathi
-location   : Aurangabad, Maharashtra, India 🇮🇳
-education  : B.Tech CSE — VIT Chennai (2023–2027)
-role       : Full Stack Developer & AI/ML Builder
-club       : Content Head @ Photography Club VITC 📸
-status     : Open to internships — Full Stack / AI / Backend
+education  : B.Tech Computer Science & Engineering
+university : VIT Chennai (2023 - 2027)
+location   : Aurangabad, Maharashtra, India
+interests  : AI/ML, Backend Engineering, Full Stack Development
+currently  : Exploring LLMs, RAG Systems & System Design
 portfolio  : https://ppw-hazel.vercel.app
-resume     : https://drive.google.com/drive/folders/1r0d08Ssd4Om1hYS2jvFJPxclmE-LGgqI
-contact    : lathiaditya2018@gmail.com
+email      : lathiaditya2018@gmail.com
 ```
 
-- 🔭 Currently building **MediLingo** — multilingual healthcare NLP platform
-- 🌱 Learning **Blockchain**, **Advanced NLP** & **System Design**
-- ⚡ Creating bugs since **2022** and fixing most of them
-- 🎲 Fun fact: I frame shots with a camera and debug code with equal obsession 📸
+- 🔭 Working on AI-powered applications and intelligent systems.
+- 🧠 Exploring LLMs, RAG pipelines, NLP and deep learning.
+- ⚙️ Interested in backend engineering, scalable systems and cloud infrastructure.
+- 📸 Photography enthusiast and former photography club lead.
+- 🚀 Always experimenting with new technologies and building projects.
 
 ---
 
-### 🌐 Connect with Me
+## 🧰 Technical Skills
 
-<p align="left">
-  <a href="https://github.com/Omegaspark504" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/aditya-lathi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
-  </a>
-  <a href="mailto:lathiaditya2018@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/Omegaspark504" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" />
-  </a>
-  <a href="https://ppw-hazel.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" />
-  </a>
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&perline=8"/>
 </p>
 
----
+### Frontend Development
 
-### 🛠 Tech Stack
-
-#### Languages
-<p align="left">
-  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python"/></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript"/></a>&nbsp;
-  <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript"/></a>&nbsp;
-  <a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java"/></a>&nbsp;
-  <a href="https://www.cprogramming.com"><img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C"/></a>&nbsp;
-  <a href="https://cplusplus.com"><img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5"/></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3"/></a>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,materialui,vite&perline=8"/>
 </p>
 
-#### Frontend
-<p align="left">
-  <a href="https://reactjs.org"><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React"/></a>&nbsp;
-  <a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js"/></a>&nbsp;
-  <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind"/></a>&nbsp;
-  <a href="https://mui.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="40" height="40" alt="Material UI"/></a>
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,mongodb,postgres,mysql,redis&perline=8"/>
 </p>
 
-#### Backend & Databases
-<p align="left">
-  <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js"/></a>&nbsp;
-  <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="40" height="40" alt="Express"/></a>&nbsp;
-  <a href="https://flask.palletsprojects.com"><img src="https://skillicons.dev/icons?i=flask" width="40" height="40" alt="Flask"/></a>&nbsp;
-  <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI"/></a>&nbsp;
-  <a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB"/></a>&nbsp;
-  <a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL"/></a>&nbsp;
-  <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL"/></a>&nbsp;
-  <a href="https://redis.io"><img src="https://skillicons.dev/icons?i=redis" width="40" height="40" alt="Redis"/></a>
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&perline=8"/>
 </p>
 
-#### AI / ML / Data Science
-<p align="left">
-  <a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="40" height="40" alt="TensorFlow"/></a>&nbsp;
-  <a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="40" height="40" alt="PyTorch"/></a>&nbsp;
-  <a href="https://opencv.org"><img src="https://skillicons.dev/icons?i=opencv" width="40" height="40" alt="OpenCV"/></a>&nbsp;
-  <a href="https://numpy.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/></a>&nbsp;
-  <a href="https://pandas.pydata.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/></a>&nbsp;
-  <a href="https://matplotlib.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/></a>&nbsp;
-  <a href="https://jupyter.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40" height="40" alt="Jupyter"/></a>
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square"/>
 </p>
 
-#### Cloud, DevOps & Tools
-<p align="left">
-  <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS"/></a>&nbsp;
-  <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/></a>&nbsp;
-  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git"/></a>&nbsp;
-  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub"/></a>&nbsp;
-  <a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/></a>&nbsp;
-  <a href="https://www.figma.com"><img src="https://skillicons.dev/icons?i=figma" width="40" height="40" alt="Figma"/></a>&nbsp;
-  <a href="https://www.postman.com"><img src="https://skillicons.dev/icons?i=postman" width="40" height="40" alt="Postman"/></a>&nbsp;
-  <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code"/></a>&nbsp;
-  <a href="https://www.arduino.cc"><img src="https://skillicons.dev/icons?i=arduino" width="40" height="40" alt="Arduino"/></a>
+### Cloud, DevOps & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vscode,figma,arduino&perline=9"/>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### 🫀 AI-Powered ECG Analysis
+
+AI-powered ECG reconstruction and myocardial infarction localization system.
+
+- ECG signal reconstruction
+- Deep learning-based classification
+- Myocardial infarction localization
+- Serial ECG analysis
+
+**Tech:** Python, PyTorch, TensorFlow, Signal Processing
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 MediLingo
+
+Multilingual healthcare platform integrating NLP and intelligent symptom analysis.
+
+- Multilingual text processing
+- Symptom information extraction
+- Disease risk prediction
+- Healthcare-focused NLP
+
+**Tech:** Python, TensorFlow, NLP, React
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 VerifyChain
+
+Decentralized credential verification system using cryptographic hashing.
+
+- QR-based verification
+- SHA-256 hashing
+- Blockchain integration
+- Tamper-resistant validation
+
+**Tech:** Solidity, Ethereum, Node.js, Web3
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ PII Guard
+
+Cloud-native platform for detecting and protecting personally identifiable information.
+
+- Automated PII detection
+- Sensitive data identification
+- Secure data processing
+- Cloud-based microservices
+
+**Tech:** Python, Flask, AWS, Docker
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💰 IntelliFin
+
+AI-driven personal finance and portfolio management platform.
+
+- Expense tracking
+- Investment monitoring
+- AI-powered financial insights
+- Predictive analytics
+
+**Tech:** MongoDB, Express, React, Node.js, Groq API
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 SmartQR
+
+QR-based metadata authentication and verification developed during internship work.
+
+- QR-based information handling
+- Metadata verification
+- Application development
+
+**Tech:** JavaScript, Web Development
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Omegaspark504&amp;theme=tokyonight&amp;hide_border=true" height="165" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Omegaspark504&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omegaspark504&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Omegaspark504&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-### 🚀 Featured Projects
+## 📈 Contribution Activity
 
 <div align="center">
 
-| 🏷 Project | 📝 Description | 🔧 Stack |
-|-----------|---------------|---------|
-| 🏥 **MediLingo** | Multilingual healthcare NLP platform with symptom extraction & disease risk prediction | Python · TensorFlow · React · NLP |
-| ☁️ **PII Guard** | Cloud-native AI platform for real-time PII detection using AWS microservices | AWS · Docker · Flask · Microservices |
-| 🔐 **VerifyChain** | Decentralised credential verification using SHA-256 cryptographic hashing | Blockchain · Node.js · Cryptography |
-| 📊 **FinDash AI** | MERN stack financial analytics dashboard with live data viz & AI insights | MongoDB · Express · React · Node |
-| 🤖 **AI Lead Generator** | Auto-generates business leads via Google Maps API + email scraping | Flask · Python · BeautifulSoup |
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omegaspark504&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
 ---
 
-### 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Omegaspark504/Omegaspark504/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+<img src="https://raw.githubusercontent.com/Omegaspark504/Omegaspark504/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+
 </div>
 
 ---
 
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on interesting projects, exploring new technologies and connecting with fellow developers.
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:58a6ff,50:a78bfa,100:2dd4bf&amp;height=100&amp;section=footer&amp;animation=twinkling" width="100%" />
+<a href="https://linkedin.com/in/aditya-lathi">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:lathiaditya2018@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://ppw-hazel.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/Omegaspark504">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![](https://komarev.com/ghpvc/?username=Omegaspark504&color=0e75b6&style=flat)](https://github.com/Omegaspark504)
+<br/><br/>
 
-*"Clean code > clever code" — open to internships · let's build something 🚀*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%"/>
+
+**"Build things that solve problems. Keep learning, keep shipping."**
 
 </div>

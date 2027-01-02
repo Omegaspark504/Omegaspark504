@@ -31,7 +31,5 @@ I'm a Computer Science student and developer who enjoys turning ideas into worki
 ### 🤝 Let's Connect & Build
 
 I enjoy collaborating, exchanging ideas, and working on projects that have a purpose.
-
 If you have an interesting idea, a challenging problem, or just want to talk tech, feel free to reach out!
-
 **Thanks for stopping by. Happy building! ✨**

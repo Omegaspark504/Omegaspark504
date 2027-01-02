@@ -10,7 +10,7 @@ I'm a Computer Science student and developer who enjoys turning ideas into worki
 ---
 
 
-<h3 align="center">🛠️ Tech Stakcs</h3>
+<h3 align="center">🛠️ Tech Stacks</h3>
 
 <div align="center">
 

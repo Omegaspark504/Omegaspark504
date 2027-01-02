@@ -9,9 +9,12 @@ I'm a Computer Science student and developer who enjoys turning ideas into worki
 
 ---
 
-### 🛠️ My Tech Toolkit
 
-A mix of tools and technologies I use to bring ideas to life.
+<h3 align="center">🛠️ My Tech Toolkit</h3>
+
+<p align="center">A mix of tools and technologies I use to bring ideas to life.</p>
+
+<div align="center">
 
 | Category | Technologies |
 |:--|:--|
@@ -21,6 +24,9 @@ A mix of tools and technologies I use to bring ideas to life.
 | 🧠 AI & Machine Learning | PyTorch, TensorFlow, scikit-learn, Computer Vision, NLP |
 | 🤖 Generative AI | LLMs, RAG, LangChain, LoRA/QLoRA Fine-tuning |
 | ☁️ Cloud & DevOps | AWS (Lambda, S3, ECS), Docker |
+
+</div>
+
 
 ---
 

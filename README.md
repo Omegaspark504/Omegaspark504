@@ -1,5 +1,5 @@
 
-# Hey there! 👋 I'm Aditya Lathi
+# Hi there! 👋 I'm Aditya Lathi
 
 ### Building things with code, intelligence, and a little creativity.
 
@@ -10,9 +10,7 @@ I'm a Computer Science student and developer who enjoys turning ideas into worki
 ---
 
 
-<h3 align="center">🛠️ My Tech Toolkit</h3>
-
-<p align="center">A mix of tools and technologies I use to bring ideas to life.</p>
+<h3 align="center">🛠️ Tech Stakcs</h3>
 
 <div align="center">
 

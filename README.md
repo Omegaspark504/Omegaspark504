@@ -1,22 +1,33 @@
-# Hi, I'm Aditya
 
-**Full-stack and AI/ML developer**
+# Hey there! 👋 I'm Aditya Lathi
 
-I like building web apps and intelligent systems that solve real problems.
+### Building things with code, intelligence, and a little creativity.
 
-[Portfolio](https://ppw-hazel.vercel.app)
+I'm a Computer Science student and developer who enjoys turning ideas into working products. My work spans **AI/ML, full-stack development, and intelligent applications** — from experimenting with models and building AI-powered systems to developing web applications and bringing everything together.
 
-## Tech stack
+🌐 **[Explore my portfolio](https://ppw-hazel.vercel.app)**
 
-| Area | Tools |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java, C++ |
-| Web | React, Next.js, Node.js, FastAPI, Flask |
-| Databases | PostgreSQL, MongoDB, DynamoDB |
-| AI/ML | PyTorch, TensorFlow, scikit-learn, Computer Vision, NLP |
-| LLMs | RAG, LangChain, LoRA/QLoRA fine-tuning |
-| Cloud and DevOps | AWS (Lambda, S3, ECS), Docker |
+---
 
-## Let's build together
+### 🛠️ My Tech Toolkit
 
-I enjoy working with people on ideas that make a difference. If you're making something useful, or have a problem worth solving, I'd love to contribute. Open an issue, start a discussion or send a pull request.
+A mix of tools and technologies I use to bring ideas to life.
+
+| Category | Technologies |
+|:--|:--|
+| 💻 Languages | Python, TypeScript, JavaScript, Java, C++ |
+| 🌐 Web Development | React, Next.js, Node.js, FastAPI, Flask |
+| 🗄️ Databases | PostgreSQL, MongoDB, DynamoDB |
+| 🧠 AI & Machine Learning | PyTorch, TensorFlow, scikit-learn, Computer Vision, NLP |
+| 🤖 Generative AI | LLMs, RAG, LangChain, LoRA/QLoRA Fine-tuning |
+| ☁️ Cloud & DevOps | AWS (Lambda, S3, ECS), Docker |
+
+---
+
+### 🤝 Let's Connect & Build
+
+I enjoy collaborating, exchanging ideas, and working on projects that have a purpose.
+
+If you have an interesting idea, a challenging problem, or just want to talk tech, feel free to reach out!
+
+**Thanks for stopping by. Happy building! ✨**

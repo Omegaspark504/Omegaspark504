@@ -5,7 +5,7 @@
 
 I'm a Computer Science student and developer who enjoys turning ideas into working products. My work spans **AI/ML, full-stack development, and intelligent applications** — from experimenting with models and building AI-powered systems to developing web applications and bringing everything together.
 
-🌐 **[Explore my portfolio](https://ppw-hazel.vercel.app)**
+🌐 **[Visit my portfolio](https://ppw-hazel.vercel.app)**
 
 ---
 

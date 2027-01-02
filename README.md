@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Aditya Lathi
+# Hi there! 👋 
 
 ### Building things with code, intelligence, and a little creativity.
 
